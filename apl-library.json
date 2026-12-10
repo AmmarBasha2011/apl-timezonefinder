@@ -3,7 +3,7 @@
  "package": "timezonefinder",
  "version": "1.0.0",
  "title": "مكتبة timezonefinder للغة APL",
- "description": "مكتبة timezonefinder للغة APL. كلمات عربية للغة APL تلف حزمة timezonefinder.",
+ "description": "تحديد المنطقة الزمنية لإحداثيات دون اتصال بأسماء عربية: الإحداثيات والحدود.",
  "entry": "timezonefinder_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
